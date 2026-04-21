@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="mcardenasdeber1.Views.Principal"
+             Title="Principal">
+    <VerticalStackLayout Spacing="30">
+        <Label 
+            Text="Ventana de registro"
+            FontSize="24"
+            HorizontalTextAlignment="Center"
+            />
+        <Border Stroke="red">
+            
+        <Picker x:Name="pPaises" Title="Escoga un Pais">
+            <Picker.Items>
+                <x:String>Ecuador
+                </x:String>
+                <x:String>Colombia
+                </x:String>
+
+            </Picker.Items>
+        </Picker>
+         
+        </Border>
+        <Button x:Name="btnselecionar"
+                Text="Mostrar pais"
+                Clicked="btnselecionar_Clicked" />
+        <DatePicker x:Name="dpFecha" Format="MM/dd/yyyy" Date="10/10/2025"/>
+        <Button x:Name="btnFecha" Text="Mostrar fecha" Clicked="btnFecha_Clicked" />
+
+
+    </VerticalStackLayout>
+</ContentPage>

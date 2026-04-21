@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="mcardenasdeber1.Views.Vhome"
+             Title="Vhome">
+
+
+    <VerticalStackLayout Spacing="25" Padding="30"
+        BackgroundColor="#F5F5F5">
+        <Label 
+            Text="Deber 1 "
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"
+            FontSize="35"
+            FontAttributes="Bold"
+            TextColor="Red"
+            Margin="0,0,0,10" />
+
+        <Entry 
+            x:Name="txtNombre" 
+            Placeholder="Ingrese nombre"
+            PlaceholderColor="#999"
+            BackgroundColor="White"
+            TextColor="#333"
+            HeightRequest="45"
+            />
+
+        <Entry 
+            x:Name="txtApellido"
+            Placeholder="Ingrese apellido"
+            PlaceholderColor="#999"
+            BackgroundColor="White"
+            TextColor="#333"
+            HeightRequest="45"
+            />
+
+        <Entry
+            x:Name="txtEdad"
+            Placeholder="Ingrese edad"
+            Keyboard="Numeric"
+            PlaceholderColor="#999"
+            BackgroundColor="White"
+            TextColor="#333"
+            HeightRequest="45"
+            TextChanged="txtEdad_TextChanged"
+            />
+
+        <Entry
+            x:Name="txtSalario"
+            Placeholder="Ingrese $$ salario"
+            PlaceholderColor="#999"
+            BackgroundColor="White"
+            TextColor="#333"
+            HeightRequest="45"
+            TextChanged="txtSalario_TextChanged"
+            />
+
+        <Button 
+            x:Name="btnCalcular"
+            Text="Calcular"
+            BackgroundColor="Red"
+            TextColor="White"
+            FontAttributes="Bold"
+            CornerRadius="10"
+            HeightRequest="50"
+            Clicked="btnCalcular_Clicked"
+            />
+        <Button 
+        x:Name="btniniciar"
+        Text="Inicio sesion"
+        BackgroundColor="Red"
+        TextColor="White"
+        FontAttributes="Bold"
+        CornerRadius="10"
+        HeightRequest="50"
+        Clicked="btniniciar_Clicked"
+        />
+    </VerticalStackLayout>
+</ContentPage>
